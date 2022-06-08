@@ -28,7 +28,7 @@ The fraction of item uses (items, consumables, etc.) to recover on a short rest,
 
 The fraction of feat uses to recover on a short rest, if the feature has charges with limited uses per short rest.
 
-# Module Features
+# Short Rest Features
 
 ![Image of a Fighter/Wizard multiclass with the Durable feat, Periapt of Wound Closure, and Arcane Recovery, in a party with a Bard with Song of Rest and the Chef feat](https://raw.githubusercontent.com/fantasycalendar/FoundryVTT-RestRecovery/main/docs/all-together-now.png)
 
