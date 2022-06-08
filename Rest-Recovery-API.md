@@ -1,24 +1,3 @@
-# Important note
-
-All of the functions below should be preceded with `game.restrecovery`, see the examples below.
-
-# Examples:
-
-### Make actor sated of both food and water for the day
-```js
-const actorD = game.actors.getName("Murderhobo McStabby");
-
-await game.restrecovery.setActorConsumableValues(actorD, { food: 1, water: 1 });
-```
-
-### Change the module profile to another one.
-```js
-await game.restrecovery.setActiveProfile("Desert");
-```
-This is just an example, you would have to set up a module profile yourself.
-
-This "Desert" module profile could for example set a higher water consumption per day, and limit short rests to 2 per long rest.
-
 # Functions
 
 <dl>
@@ -55,20 +34,17 @@ This "Desert" module profile could for example set a higher water consumption pe
 
 ## getAllProfiles() ⇒ <code>Array.&lt;string&gt;</code>
 Returns an array containing all the module profile names
-
-**Kind**: global function  
+ 
 <a name="getAllProfilesData"></a>
 
 ## getAllProfilesData() ⇒ <code>object</code>
 Returns the module profile object with each ones' settings
-
-**Kind**: global function  
+ 
 <a name="getProfileData"></a>
 
 ## getProfileData(inProfileName) ⇒ <code>object</code>
 Returns a given module profile's data if it exists
 
-**Kind**: global function  
 
 | Param | Type |
 | --- | --- |
@@ -78,20 +54,17 @@ Returns a given module profile's data if it exists
 
 ## getActiveProfile() ⇒ <code>string</code>
 Returns the name of the active module profile
-
-**Kind**: global function  
+ 
 <a name="getActiveProfileData"></a>
 
 ## getActiveProfileData() ⇒ <code>object</code>
 Returns the data for the active module profile
-
-**Kind**: global function  
+ 
 <a name="setActiveProfile"></a>
 
 ## setActiveProfile(inProfileName) ⇒ <code>Promise.&lt;object&gt;</code>
 Sets the current active module profile
 
-**Kind**: global function  
 
 | Param | Type |
 | --- | --- |
@@ -102,7 +75,6 @@ Sets the current active module profile
 ## updateProfiles(inProfiles) ⇒ <code>Promise.&lt;\*&gt;</code>
 Updates all module profiles with new settings.  This may be a partial update (such as only updating some keys of some profiles).
 
-**Kind**: global function  
 
 | Param | Type |
 | --- | --- |
@@ -113,7 +85,6 @@ Updates all module profiles with new settings.  This may be a partial update (su
 ## updateProfile(inProfileName, inData) ⇒ <code>Promise.&lt;\*&gt;</code>
 Applies new settings on a given module profile. This may be a partial update (such as only updating one key of a given profile).
 
-**Kind**: global function  
 
 | Param | Type |
 | --- | --- |
@@ -125,7 +96,6 @@ Applies new settings on a given module profile. This may be a partial update (su
 ## setActorConsumableValues(actor, [food], [water], [starvation]) ⇒ <code>Promise.&lt;boolean&gt;</code>
 Sets the food, water, and/or starvation levels of a given actor.
 
-**Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
