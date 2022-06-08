@@ -11,10 +11,13 @@ const actorD = game.actors.getName("Murderhobo McStabby")
 game.restrecovery.setActorConsumableValues(actorD, { food: 1, water: 1 });
 ```
 
-### Change the module profile to another one
+### Change the module profile to another one.
 ```js
-game.restrecovery.setActiveProfile("Desert") // This may set higher water consumption and limit short rests to 2 per long rest
+game.restrecovery.setActiveProfile("Desert") 
 ```
+This is just an example, you would have to set up a module profile yourself.
+
+This "Desert" module profile could for example set a higher water consumption per day, and limit short rests to 2 per long rest.
 
 # Functions
 
