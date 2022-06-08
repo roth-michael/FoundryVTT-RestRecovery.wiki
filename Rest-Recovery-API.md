@@ -1,8 +1,8 @@
-## Important note
+# Important note
 
 All of the functions below should be preceded with `game.restrecovery`, see the examples below.
 
-## Examples:
+# Examples:
 
 ### Make actor sated of both food and water for the day
 ```js
@@ -16,7 +16,7 @@ game.restrecovery.setActorConsumableValues(actorD, { food: 1, water: 1 });
 game.restrecovery.setActiveProfile("Desert") // This may set higher water consumption and limit short rests to 2 per long rest
 ```
 
-## Functions
+# Functions
 
 <dl>
 <dt><a href="#getAllProfiles">getAllProfiles()</a> ⇒ <code>Array.&lt;string&gt;</code></dt>
