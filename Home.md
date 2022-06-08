@@ -1,5 +1,6 @@
 # Table of Contents
 
+* [API](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/api)
 * [General Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/general-settings)
 * [Long Rest Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/long-rest-settings)
 * [Short Rest Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/short-rest-settings)
