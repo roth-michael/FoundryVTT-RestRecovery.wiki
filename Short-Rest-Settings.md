@@ -1,5 +1,3 @@
-# Settings
-
 ## Ignore inactive player characters
 
 If you have a Bard with the Song of Rest or a Chef in your party, this will only consider them as present if the owning player is active and logged on.
