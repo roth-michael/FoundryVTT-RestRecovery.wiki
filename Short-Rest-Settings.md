@@ -18,10 +18,31 @@ This prevents characters from rolling hit dice during short rests.
 
 The fraction of resources to recover on a short rest.
 
+Available choices for this setting are as follows:
+* None
+* Quarter
+* Half
+* Full *(Default)*
+* Custom Formula
+
 ## Item uses recovery fraction
 
 The fraction of item uses (items, consumables, etc.) to recover on a short rest, if the item has charges with limited uses per short rest.
 
+Available choices for this setting are as follows:
+* None
+* Quarter
+* Half
+* Full *(Default)*
+* Custom Formula
+
 ## Feat uses recovery fraction
 
 The fraction of feat uses to recover on a short rest, if the feature has charges with limited uses per short rest.
+
+Available choices for this setting are as follows:
+* None
+* Quarter
+* Half
+* Full *(Default)*
+* Custom Formula
