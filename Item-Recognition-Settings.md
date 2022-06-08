@@ -30,7 +30,9 @@ This configures what the Chef feat is called in your game.
 
 ## Chef Tools name
 
-This configures what the chef tools item is called in your game. Leave this blank if you want to disable chef requiring tools to use the feat.
+This configures what the chef tools item is called in your game.
+
+Leave this setting blank if you want to disable chef requiring tools to use the feat.
 
 ## Durable feat name
 
