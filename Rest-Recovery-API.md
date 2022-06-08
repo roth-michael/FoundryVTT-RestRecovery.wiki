@@ -6,14 +6,14 @@ All of the functions below should be preceded with `game.restrecovery`, see the 
 
 ### Make actor sated of both food and water for the day
 ```js
-const actorD = game.actors.getName("Murderhobo McStabby")
+const actorD = game.actors.getName("Murderhobo McStabby");
 
-game.restrecovery.setActorConsumableValues(actorD, { food: 1, water: 1 });
+await game.restrecovery.setActorConsumableValues(actorD, { food: 1, water: 1 });
 ```
 
 ### Change the module profile to another one.
 ```js
-game.restrecovery.setActiveProfile("Desert") 
+await game.restrecovery.setActiveProfile("Desert");
 ```
 This is just an example, you would have to set up a module profile yourself.
 
