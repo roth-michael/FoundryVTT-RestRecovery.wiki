@@ -1,3 +1,23 @@
+# Important note
+
+All of the functions below should be preceded with `game.restrecovery`, see the examples below.
+
+# Examples:
+
+### Make actor sated of both food and water for the day
+```js
+const actorD = game.actors.getName("Murderhobo McStabby");
+await game.restrecovery.setActorConsumableValues(actorD, { food: 1, water: 1 });
+```
+
+### Change the module profile to another one.
+```js
+await game.restrecovery.setActiveProfile("Desert");
+```
+This is just an example, you would have to set up a module profile yourself.
+
+This "Desert" module profile could for example set a higher water consumption per day, and limit short rests to 2 per long rest.
+
 # Functions
 
 <dl>
