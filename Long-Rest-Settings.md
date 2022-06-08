@@ -1,5 +1,3 @@
-# Long Rest Settings
-
 ## Enable exhaustion automation
 
 This makes it so that exhaustion is subtracted by 1 every long rest.
