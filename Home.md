@@ -14,6 +14,7 @@ Like what we've done? Buy us a coffee!
 
 * [Rest Recovery API](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/Rest-Recovery-API)
 * [General Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/general-settings)
+* [Actor Traits](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/Actor-Traits)
 * [Long Rest Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/long-rest-settings)
 * [Short Rest Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/short-rest-settings)
 * [Food & Water Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/food-&-water-settings)
