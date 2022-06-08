@@ -1,4 +1,6 @@
-## Short Rest Mechanics
+## Settings
+
+## Module Features
 
 ![Image of a Fighter/Wizard multiclass with the Durable feat, Periapt of Wound Closure, and Arcane Recovery, in a party with a Bard with Song of Rest and the Chef feat](https://raw.githubusercontent.com/fantasycalendar/FoundryVTT-RestRecovery/main/docs/all-together-now.png)
 
