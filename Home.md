@@ -1,30 +1,18 @@
 # Rest Recovery for 5E
 
-<img src="https://app.fantasy-calendar.com/resources/computerworks-logo-full.png" alt="Fantasy Computerworks Logo" width="400"/>
-
-A module made by [Fantasy Computerworks](http://fantasycomputer.works/).
-
-Like what we've done? Buy us a coffee!
-
-<a href='https://ko-fi.com/H2H2LCCQ' target='_blank'><img height='60' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-
-<hr>
-
 ## Table of Contents
 
-* [API & Functions](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/Rest-Recovery-API)
-* [General Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/general-settings)
-* [Actor Traits](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/Actor-Traits)
-* [Long Rest Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/long-rest-settings)
-* [Short Rest Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/short-rest-settings)
-* [Food & Water Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/food-&-water-settings)
-* [Item Recognition Settings](https://github.com/fantasycalendar/FoundryVTT-RestRecovery/wiki/item-recognition-settings)
-
-![Image of the Rest Recovery 5e long rest settings](https://raw.githubusercontent.com/fantasycalendar/FoundryVTT-RestRecovery/main/docs/rest-rules.png)
+* [API & Functions](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/Rest-Recovery-API)
+* [General Settings](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/general-settings)
+* [Actor Traits](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/Actor-Traits)
+* [Long Rest Settings](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/long-rest-settings)
+* [Short Rest Settings](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/short-rest-settings)
+* [Food & Water Settings](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/food-&-water-settings)
+* [Item Recognition Settings](https://github.com/roth-michael/FoundryVTT-RestRecovery/wiki/item-recognition-settings)
 
 # Short Rest Features
 
-![Image of a Fighter/Wizard multiclass with the Durable feat, Periapt of Wound Closure, and Arcane Recovery, in a party with a Bard with Song of Rest and the Chef feat](https://raw.githubusercontent.com/fantasycalendar/FoundryVTT-RestRecovery/main/docs/all-together-now.png)
+![Image of a Fighter/Wizard multiclass with the Durable feat, Periapt of Wound Closure, and Arcane Recovery, in a party with a Bard with Song of Rest and the Chef feat](https://raw.githubusercontent.com/roth-michael/FoundryVTT-RestRecovery/main/docs/all-together-now.png)
 
 ## Class Feature: [Arcane Recovery](https://www.dndbeyond.com/classes/wizard#ArcaneRecovery-411) (Wizards), [Natural Recovery](https://www.dndbeyond.com/classes/druid#CircleoftheLand) (Druids)
 
